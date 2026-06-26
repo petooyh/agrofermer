@@ -1,0 +1,16 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Плуг">
+    <rect x="0" y="0" width="100" height="100" rx="10" fill="#eef2e6"/>
+    <g transform="translate(16,30)">
+        <rect x="0" y="6" width="64" height="9" rx="3" fill="#5d5a4f"/>
+        <path d="M4 15 L0 44 L16 44 L18 15 Z" fill="#c47b2c"/>
+        <path d="M24 15 L20 44 L36 44 L38 15 Z" fill="#c47b2c"/>
+        <path d="M44 15 L40 44 L56 44 L58 15 Z" fill="#c47b2c"/>
+        <circle cx="58" cy="6" r="9" fill="#2c2a24"/>
+        <circle cx="58" cy="6" r="3.5" fill="#cfcabf"/>
+        <!-- борозды под плугом -->
+        <g stroke="#b8a679" stroke-width="2.5" opacity="0.6">
+            <line x1="0" y1="50" x2="64" y2="50"/>
+            <line x1="0" y1="56" x2="64" y2="56"/>
+        </g>
+    </g>
+</svg>

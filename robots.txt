@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /includes/
+Disallow: /database.sql
+
+Host: agrofermer-ryazan.ru
+Sitemap: https://agrofermer-ryazan.ru/sitemap.xml
